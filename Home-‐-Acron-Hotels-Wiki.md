@@ -18,21 +18,21 @@ Please use the links below to navigate through the documentation. If you are new
 
 ### Core System
 
-  * **[1. Architecture Overview](https://www.google.com/search?q=1.-Architecture-Overview)**
+  * **1. Architecture Overview**
       * *Learn about the directory tree, the separation of `v2` modern assets, and the "DRY" modular component design philosophy.*
-  * **[2. PHP Components Guide](https://www.google.com/search?q=2.-PHP-Components-Guide)**
+  * **2. PHP Components Guide**
       * *Understand how global layouts, masonry galleries, property grids, and the booking engine are dynamically rendered using PHP arrays.*
 
 ### Frontend & Styling
 
-  * **[3. CSS & Styling Guide](https://www.google.com/search?q=3.-CSS-Styling-Guide)**
+  * **3. CSS & Styling Guide**
       * *Rules for using Bootstrap 5 utility classes, modifying brand colors via CSS variables, and safely overriding vendor styles.*
-  * **[4. JavaScript & Interactivity](https://www.google.com/search?q=4.-JavaScript-Interactivity)**
+  * **4. JavaScript & Interactivity**
       * *Deep dive into `script.js`, including the STAAH URL construction logic, date validation constraints, and UI initializations (Swiper, AOS, GLightbox).*
 
 ### Operations & Daily Tasks
 
-  * **[[5. Maintenance & Editing Guide](https://www.google.com/search?q=5.-Maintenance-Editing-Guide)](https://www.google.com/search?q=5.-Maintenance-Editing-Guide)**
+  * **5. Maintenance & Editing Guide**
       * *The step-by-step instruction manual. Learn how to change text, swap images, update property IDs, modify contact form routing, and add new exclusive deals.*
 
 -----
@@ -56,6 +56,6 @@ Before you begin making changes, ensure you are familiar with the core technolog
 
 ## 🚀 Getting Started
 
-**For New Developers:** Start with **[[1. Architecture Overview](https://www.google.com/search?q=1.-Architecture-Overview)](https://www.google.com/search?q=1.-Architecture-Overview)** to familiarize yourself with how data flows from the root property pages (e.g., `waterfront.php`) into the modular components (`v2/components/`).
+**For New Developers:** Start with **1. Architecture Overview** to familiarize yourself with how data flows from the root property pages (e.g., `waterfront.php`) into the modular components (`v2/components/`).
 
-**For Content Managers:** If you simply need to update a photo, change a room description, or add a new promotional banner, jump straight to **[[5. Maintenance & Editing Guide](https://www.google.com/search?q=5.-Maintenance-Editing-Guide)](https://www.google.com/search?q=5.-Maintenance-Editing-Guide)** for safe, copy-pasteable instructions.
+**For Content Managers:** If you simply need to update a photo, change a room description, or add a new promotional banner, jump straight to **5. Maintenance & Editing Guide** for safe, copy-pasteable instructions.
